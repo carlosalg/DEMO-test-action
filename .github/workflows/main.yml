@@ -7,7 +7,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - id: foo
-        uses: carlosalg/DEMO-composite-action@v1
+        uses: carlosalg/DEMO-composite-action@v1.0.1
         with:
           who-to-greet: 'Mona the Octocat'
       - run: echo random-number "$RANDOM_NUMBER"
